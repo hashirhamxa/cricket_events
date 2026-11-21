@@ -104,11 +104,19 @@ def get_tournament_mapping(base_url):
     r = SESSION.get(f"{base_url}/items/tournaments?limit=-1", timeout=25)
     tourneys = r.json().get('data', [])
     name_to_id = {}
-    for t in tourneys:
+    # Prioritize visible tournaments so they win over hidden/archived duplicates
+    sorted_tourneys = sorted(tourneys, key=lambda t: 1 if t.get('is_visible') else 0)
+    for t in sorted_tourneys:
         t_id = t['id']
         name = (t.get('name') or '').strip()
         if name:
             name_to_id[norm_name(name)] = (t_id, name)
+    
+    # Explicit canonical tournament aliases
+    name_to_id['abudhabit10league2026'] = (215, 'Abu Dhabi T10 2026')
+    name_to_id['abudhabit102026'] = (215, 'Abu Dhabi T10 2026')
+    name_to_id['bangladeshtouroofsouthafrica2026'] = (210, 'Bangladesh Tour of South Africa, 2026')
+    
     return name_to_id, tourneys
 
 def safe_request(method, url, **kwargs):
@@ -190,6 +198,12 @@ def sync_single_event(args):
     if event_slug in slug_to_event:
         existing_ev = slug_to_event[event_slug]
         event_db_id = existing_ev['id']
+        # Preserve existing is_visible and never turn is_live from True to False
+        if existing_ev.get('is_live') is True:
+            event_payload['is_live'] = True
+        if existing_ev.get('is_visible') is not None:
+            event_payload['is_visible'] = existing_ev.get('is_visible')
+
         res_up = safe_request('PATCH', f"{base_url}/items/events/{event_db_id}", json=event_payload)
         if res_up.status_code in [200, 204]:
             action = f"[{env_name}] [UPDATED] Event #{event_db_id}: {event_name} (Slug: {event_slug})"
@@ -201,6 +215,19 @@ def sync_single_event(args):
             created_ev = res_cr.json().get('data', {})
             event_db_id = created_ev.get('id')
             action = f"[{env_name}] [CREATED] Event #{event_db_id}: {event_name} (Slug: {event_slug})"
+        elif res_cr.status_code == 400 and 'RECORD_NOT_UNIQUE' in res_cr.text:
+            r_get = safe_request('GET', f"{base_url}/items/events?filter[event_slug][_eq]={event_slug}&fields=id,is_live,is_visible")
+            if r_get.status_code == 200 and r_get.json().get('data'):
+                rec_ev = r_get.json()['data'][0]
+                event_db_id = rec_ev['id']
+                if rec_ev.get('is_live') is True:
+                    event_payload['is_live'] = True
+                if rec_ev.get('is_visible') is not None:
+                    event_payload['is_visible'] = rec_ev.get('is_visible')
+                safe_request('PATCH', f"{base_url}/items/events/{event_db_id}", json=event_payload)
+                action = f"[{env_name}] [RECOVERED/UPDATED] Event #{event_db_id}: {event_name} (Slug: {event_slug})"
+            else:
+                return f"[{env_name}] [FAIL CREATE] '{event_name}': {res_cr.status_code} - {res_cr.text}"
         else:
             return f"[{env_name}] [FAIL CREATE] '{event_name}': {res_cr.status_code} - {res_cr.text}"
 
@@ -301,7 +328,7 @@ def sync_feed_for_env(base_url, env_name, events_data, feed_label):
     chunk_size = 25
     for i in range(0, len(slugs), chunk_size):
         chunk = slugs[i:i + chunk_size]
-        url = f"{base_url}/items/events?filter[event_slug][_in]={','.join(chunk)}&fields=id,event_slug,event_name&limit=-1"
+        url = f"{base_url}/items/events?filter[event_slug][_in]={','.join(chunk)}&fields=id,event_slug,event_name,is_live,is_visible&limit=-1"
         for attempt in range(3):
             try:
                 r_ev = SESSION.get(url, timeout=25)
