@@ -1,45 +1,63 @@
 {
-  "fitzherbert-park_palmerston-north": {
-    "name": "Fitzherbert Park",
-    "city": "Palmerston North",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "university-oval_dunedin": {
-    "name": "University Oval",
-    "city": "Dunedin",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "basin-reserve_wellington": {
-    "name": "Basin Reserve",
-    "city": "Wellington",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
   "sydney-cricket-ground_sydney": {
     "name": "Sydney Cricket Ground",
     "city": "Sydney",
     "country": "Australia",
     "timezone": "+11:00"
   },
+  "perth-stadium_perth": {
+    "name": "Perth Stadium",
+    "city": "Perth",
+    "country": "Australia",
+    "timezone": "+08:00"
+  },
+  "university-of-doha-for-science-and-technology_doha": {
+    "name": "University of Doha for Science and Technology",
+    "city": "Doha",
+    "country": "Qatar",
+    "timezone": "+03:00"
+  },
+  "west-end-park-international-cricket-stadium_doha": {
+    "name": "West End Park International Cricket Stadium",
+    "city": "Doha",
+    "country": "Qatar",
+    "timezone": "+03:00"
+  },
+  "supersport-park_centurion": {
+    "name": "SuperSport Park",
+    "city": "Centurion",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "karwan-cricket-ground_ajman": {
+    "name": "Karwan Cricket Ground",
+    "city": "Ajman",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "seven-districts-ground_ajman": {
+    "name": "Seven Districts Ground",
+    "city": "Ajman",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "sharjah-cricket-stadium_sharjah": {
+    "name": "Sharjah Cricket Stadium",
+    "city": "Sharjah",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "adelaide-oval_adelaide": {
+    "name": "Adelaide Oval",
+    "city": "Adelaide",
+    "country": "Australia",
+    "timezone": "+10:30"
+  },
   "bayuemas-oval_kuala-lumpur": {
     "name": "Bayuemas Oval",
     "city": "Kuala Lumpur",
     "country": "Malaysia",
     "timezone": "+08:00"
-  },
-  "sovima-cricket-ground_dimapur": {
-    "name": "Sovima Cricket Ground",
-    "city": "Dimapur",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "nagaland-cricket-stadium-sovima_dimapur": {
-    "name": "Nagaland Cricket Stadium, Sovima",
-    "city": "Dimapur",
-    "country": "India",
-    "timezone": "+05:30"
   },
   "jadavpur-university-campus-2nd-ground_kolkata": {
     "name": "Jadavpur University Campus 2nd Ground",
@@ -71,12 +89,6 @@
     "country": "India",
     "timezone": "+05:30"
   },
-  "holkar-stadium_indore": {
-    "name": "Holkar Stadium",
-    "city": "Indore",
-    "country": "India",
-    "timezone": "+05:30"
-  },
   "wankhede-stadium_mumbai": {
     "name": "Wankhede Stadium",
     "city": "Mumbai",
@@ -89,95 +101,23 @@
     "country": "India",
     "timezone": "+05:30"
   },
-  "allan-border-field_brisbane": {
-    "name": "Allan Border Field",
-    "city": "Brisbane",
+  "holkar-stadium_indore": {
+    "name": "Holkar Stadium",
+    "city": "Indore",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "nagaland-cricket-stadium-sovima_dimapur": {
+    "name": "Nagaland Cricket Stadium, Sovima",
+    "city": "Dimapur",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "carrara-oval_queensland": {
+    "name": "Carrara Oval",
+    "city": "Queensland",
     "country": "Australia",
     "timezone": "+10:00"
-  },
-  "junction-oval_melbourne": {
-    "name": "Junction Oval",
-    "city": "Melbourne",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "karwan-cricket-ground_ajman": {
-    "name": "Karwan Cricket Ground",
-    "city": "Ajman",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
-  "seven-districts-ground_ajman": {
-    "name": "Seven Districts Ground",
-    "city": "Ajman",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
-  "university-of-doha-for-science-and-technology_doha": {
-    "name": "University of Doha for Science and Technology",
-    "city": "Doha",
-    "country": "Qatar",
-    "timezone": "+03:00"
-  },
-  "west-end-park-international-cricket-stadium_doha": {
-    "name": "West End Park International Cricket Stadium",
-    "city": "Doha",
-    "country": "Qatar",
-    "timezone": "+03:00"
-  },
-  "kingsmead_durban": {
-    "name": "Kingsmead",
-    "city": "Durban",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "senwes-park_potchefstroom": {
-    "name": "Senwes Park",
-    "city": "Potchefstroom",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "mangaung-oval_bloemfontein": {
-    "name": "Mangaung Oval",
-    "city": "Bloemfontein",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "lc-de-villiers-oval_pretoria": {
-    "name": "LC de Villiers Oval",
-    "city": "Pretoria",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "harare-sports-club_harare": {
-    "name": "Harare Sports Club",
-    "city": "Harare",
-    "country": "Zimbabwe",
-    "timezone": "+02:00"
-  },
-  "polokwane-cricket-club_polokwane": {
-    "name": "Polokwane Cricket Club",
-    "city": "Polokwane",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "willowmoore-park_benoni": {
-    "name": "Willowmoore Park",
-    "city": "Benoni",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "recreation-ground_oudtshoorn": {
-    "name": "Recreation Ground",
-    "city": "Oudtshoorn",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "sharjah-cricket-stadium_sharjah": {
-    "name": "Sharjah Cricket Stadium",
-    "city": "Sharjah",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
   },
   "dubai-international-cricket-stadium_dubai": {
     "name": "Dubai International Cricket Stadium",
@@ -185,29 +125,17 @@
     "country": "United Arab Emirates",
     "timezone": "+04:00"
   },
-  "perth-stadium_perth": {
-    "name": "Perth Stadium",
-    "city": "Perth",
+  "junction-oval_melbourne": {
+    "name": "Junction Oval",
+    "city": "Melbourne",
     "country": "Australia",
-    "timezone": "+08:00"
+    "timezone": "+11:00"
   },
-  "supersport-park_centurion": {
-    "name": "SuperSport Park",
-    "city": "Centurion",
-    "country": "South Africa",
+  "harare-sports-club_harare": {
+    "name": "Harare Sports Club",
+    "city": "Harare",
+    "country": "Zimbabwe",
     "timezone": "+02:00"
-  },
-  "adelaide-oval_adelaide": {
-    "name": "Adelaide Oval",
-    "city": "Adelaide",
-    "country": "Australia",
-    "timezone": "+10:30"
-  },
-  "carrara-oval_queensland": {
-    "name": "Carrara Oval",
-    "city": "Queensland",
-    "country": "Australia",
-    "timezone": "+10:00"
   },
   "north-sydney-oval_sydney": {
     "name": "North Sydney Oval",
@@ -239,6 +167,12 @@
     "country": "South Africa",
     "timezone": "+02:00"
   },
+  "willowmoore-park_benoni": {
+    "name": "Willowmoore Park",
+    "city": "Benoni",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
   "bca-stadium-kotambi_vadodara": {
     "name": "BCA Stadium, Kotambi",
     "city": "Vadodara",
@@ -251,6 +185,18 @@
     "country": "United Arab Emirates",
     "timezone": "+04:00"
   },
+  "university-oval_dunedin": {
+    "name": "University Oval",
+    "city": "Dunedin",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "bay-oval_mount-maunganui": {
+    "name": "Bay Oval",
+    "city": "Mount Maunganui",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
   "hagley-oval_christchurch": {
     "name": "Hagley Oval",
     "city": "Christchurch",
@@ -262,6 +208,12 @@
     "city": "Brisbane",
     "country": "Australia",
     "timezone": "+10:00"
+  },
+  "waca-ground_perth": {
+    "name": "W.A.C.A. Ground",
+    "city": "Perth",
+    "country": "Australia",
+    "timezone": "+08:00"
   },
   "buffalo-park_east-london": {
     "name": "Buffalo Park",

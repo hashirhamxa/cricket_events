@@ -83,8 +83,8 @@ def get_all_streaming_ids(base_url):
     global ALL_STREAMING_IDS
     if not ALL_STREAMING_IDS:
         try:
-            r = SESSION.get(f"{base_url}/items/streaming?limit=-1", timeout=15)
-            if r.status_code == 200:
+            r = safe_request('GET', f"{base_url}/items/streaming?limit=-1", timeout=20)
+            if r and r.status_code == 200:
                 ALL_STREAMING_IDS = [s['id'] for s in r.json().get('data', [])]
         except Exception:
             pass
@@ -95,13 +95,13 @@ def link_tournament_to_all_streamings(base_url, tournament_id):
     for s_id in s_ids:
         try:
             payload = {"streaming_id": s_id, "tournaments_id": tournament_id}
-            SESSION.post(f"{base_url}/items/streaming_tournaments_1", json=payload, timeout=10)
+            safe_request('POST', f"{base_url}/items/streaming_tournaments_1", json=payload, timeout=15)
         except Exception:
             pass
 
 def get_tournament_mapping(base_url):
     """Fetch all tournaments from Directus and map name to tournament ID."""
-    r = SESSION.get(f"{base_url}/items/tournaments?limit=-1", timeout=25)
+    r = safe_request('GET', f"{base_url}/items/tournaments?limit=-1", timeout=35)
     tourneys = r.json().get('data', [])
     name_to_id = {}
     # Prioritize visible tournaments so they win over hidden/archived duplicates
@@ -119,10 +119,10 @@ def get_tournament_mapping(base_url):
     
     return name_to_id, tourneys
 
-def safe_request(method, url, **kwargs):
+def safe_request(method, url, timeout=25, **kwargs):
     for attempt in range(4):
         try:
-            return SESSION.request(method, url, timeout=25, **kwargs)
+            return SESSION.request(method, url, timeout=timeout, **kwargs)
         except Exception as ex:
             if attempt == 3:
                 raise ex
