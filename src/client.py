@@ -47,10 +47,43 @@ class CricbuzzClient:
         }
         self.session.headers.update(self.headers)
 
+    def _fetch_via_curl(self, url: str) -> Optional[str]:
+        """Fetch via system curl with retries (resolves OpenSSL bad record mac issues in Python 3.14)."""
+        import subprocess
+        for attempt in range(MAX_RETRIES):
+            try:
+                cmd = [
+                    "curl.exe",
+                    "-s",
+                    "-L",
+                    "--http1.1",
+                    "--retry", "2",
+                    "--retry-delay", "1",
+                    "--max-time", str(self.timeout),
+                    "-H", f"User-Agent: {self.headers.get('User-Agent', DEFAULT_USER_AGENT)}",
+                    url,
+                ]
+                res = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
+                if res.returncode == 0 and len(res.stdout) > 500:
+                    return res.stdout
+                time.sleep(1.0 * (attempt + 1))
+            except Exception as e:
+                logger.warning(f"curl attempt {attempt + 1} failed for {url}: {e}")
+                time.sleep(1.0)
+        return None
+
     def fetch_url(self, url: str) -> str:
-        """Fetch content of a URL with error handling and throttling."""
+        """Fetch content of a URL with resilient curl-first strategy."""
         logger.debug(f"Fetching URL: {url}")
         time.sleep(REQUEST_DELAY_SECONDS)
+        
+        # Primary: curl.exe (avoids Python 3.14 OpenSSL DECRYPTION_FAILED_OR_BAD_RECORD_MAC bug on Windows)
+        curl_res = self._fetch_via_curl(url)
+        if curl_res:
+            return curl_res
+
+        # Fallback: requests.Session
+        logger.warning(f"curl fetch failed for {url}; attempting requests fallback...")
         response = self.session.get(url, timeout=self.timeout)
         response.raise_for_status()
         return response.text
@@ -101,8 +134,19 @@ class CricbuzzClient:
         """Download raw image bytes for a Cricbuzz image ID."""
         url = CRICBUZZ_IMAGE_URL.format(image_id=image_id)
         logger.debug(f"Downloading image from {url}")
+        # Primary: curl.exe with retry
         try:
-            time.sleep(0.1)  # small rate limit
+            import subprocess
+            cmd = ["curl.exe", "-s", "-L", "--retry", "2", "--retry-delay", "1", "--max-time", str(self.timeout), url]
+            res = subprocess.run(cmd, capture_output=True)
+            if res.returncode == 0 and len(res.stdout) > 100:
+                return res.stdout
+        except Exception:
+            pass
+
+        # Fallback: requests.Session
+        try:
+            time.sleep(0.05)
             resp = self.session.get(url, timeout=self.timeout)
             if resp.status_code == 200 and len(resp.content) > 0:
                 return resp.content
