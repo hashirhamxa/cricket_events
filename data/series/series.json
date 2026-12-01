@@ -1,27 +1,39 @@
 {
-  "13097": {
-    "id": 13097,
-    "name": "Plunket Shield 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 10
-  },
   "12543": {
     "id": 12543,
     "name": "India tour of New Zealand 2026",
     "category": "INTERNATIONAL",
+    "matchCount": 2
+  },
+  "13441": {
+    "id": 13441,
+    "name": "England Lions tour of South Africa, 2026",
+    "category": "DOMESTIC",
     "matchCount": 4
   },
-  "13140": {
-    "id": 13140,
-    "name": "CSA Four-Day Series Division One 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 10
+  "11606": {
+    "id": 11606,
+    "name": "Bangladesh tour of South Africa, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 4
   },
-  "13160": {
-    "id": 13160,
-    "name": "CSA Provincial One-Day Challenge Division Two 2026-27",
+  "12677": {
+    "id": 12677,
+    "name": "Womens Big Bash League 2026",
+    "category": "WOMEN",
+    "matchCount": 6
+  },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
     "category": "DOMESTIC",
-    "matchCount": 2
+    "matchCount": 40
+  },
+  "12232": {
+    "id": 12232,
+    "name": "England Women U19 tour of India 2026",
+    "category": "WOMEN",
+    "matchCount": 5
   },
   "12037": {
     "id": 12037,
@@ -35,42 +47,6 @@
     "category": "T20_LEAGUE",
     "matchCount": 16
   },
-  "12221": {
-    "id": 12221,
-    "name": "England A Women tour of India 2026",
-    "category": "WOMEN",
-    "matchCount": 5
-  },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 32
-  },
-  "13441": {
-    "id": 13441,
-    "name": "England Lions tour of South Africa, 2026",
-    "category": "DOMESTIC",
-    "matchCount": 2
-  },
-  "12677": {
-    "id": 12677,
-    "name": "Womens Big Bash League 2026",
-    "category": "WOMEN",
-    "matchCount": 5
-  },
-  "11606": {
-    "id": 11606,
-    "name": "Bangladesh tour of South Africa, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 3
-  },
-  "12232": {
-    "id": 12232,
-    "name": "England Women U19 tour of India 2026",
-    "category": "WOMEN",
-    "matchCount": 5
-  },
   "11876": {
     "id": 11876,
     "name": "England tour of Australia, 2026",
@@ -81,18 +57,36 @@
     "id": 12717,
     "name": "Sheffield Shield 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 6
+    "matchCount": 18
+  },
+  "13140": {
+    "id": 13140,
+    "name": "CSA Four-Day Series Division One 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 18
   },
   "13607": {
     "id": 13607,
     "name": "Super 90 League 2026",
     "category": "DOMESTIC",
-    "matchCount": 2
+    "matchCount": 10
+  },
+  "12221": {
+    "id": 12221,
+    "name": "England A Women tour of India 2026",
+    "category": "WOMEN",
+    "matchCount": 5
   },
   "13453": {
     "id": 13453,
     "name": "ICC Cricket World Cup Qualifier Play-off 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 6
+    "matchCount": 10
+  },
+  "13603": {
+    "id": 13603,
+    "name": "Pakistan Women tour of West Indies, 2026",
+    "category": "WOMEN",
+    "matchCount": 1
   }
 }

@@ -13414,5 +13414,57 @@
     "flag": "images/flags/kenya.png",
     "primaryColor": null,
     "secondaryColor": null
+  },
+  "4071": {
+    "id": 4071,
+    "name": "Bristol Lions",
+    "shortName": "BRL",
+    "country": "England",
+    "category": "DOMESTIC",
+    "imageId": 174284,
+    "logo": "images/teams/4071.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4071.png",
+    "flag": "images/flags/england.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4060": {
+    "id": 4060,
+    "name": "Nottinghamshire Women",
+    "shortName": "NOTTSW",
+    "country": "England",
+    "category": "WOMEN",
+    "imageId": 1138327,
+    "logo": "images/teams/4060.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4060.png",
+    "flag": "images/flags/england.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4051": {
+    "id": 4051,
+    "name": "Falkland Islands Women",
+    "shortName": "FALKW",
+    "country": "Falkland Islands",
+    "category": "WOMEN",
+    "imageId": 1138250,
+    "logo": "images/teams/4051.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4051.png",
+    "flag": "images/flags/falkland-islands.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4040": {
+    "id": 4040,
+    "name": "Saint Helena Women",
+    "shortName": "SHNW",
+    "country": "Saint Helena",
+    "category": "WOMEN",
+    "imageId": 1138249,
+    "logo": "images/teams/4040.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4040.png",
+    "flag": "images/flags/saint-helena.png",
+    "primaryColor": null,
+    "secondaryColor": null
   }
 }
