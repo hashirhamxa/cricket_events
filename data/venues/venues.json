@@ -1,9 +1,9 @@
 {
-  "hagley-oval_christchurch": {
-    "name": "Hagley Oval",
-    "city": "Christchurch",
-    "country": "New Zealand",
-    "timezone": "+13:00"
+  "buffalo-park_east-london": {
+    "name": "Buffalo Park",
+    "city": "East London",
+    "country": "South Africa",
+    "timezone": "+02:00"
   },
   "city-oval_pietermaritzburg": {
     "name": "City Oval",
@@ -11,27 +11,15 @@
     "country": "South Africa",
     "timezone": "+02:00"
   },
-  "buffalo-park_east-london": {
-    "name": "Buffalo Park",
-    "city": "East London",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "junction-oval_melbourne": {
-    "name": "Junction Oval",
-    "city": "Melbourne",
-    "country": "Australia",
-    "timezone": "+11:00"
+  "cb-patel-international-cricket-stadium_surat": {
+    "name": "CB Patel International Cricket Stadium",
+    "city": "Surat",
+    "country": "India",
+    "timezone": "+05:30"
   },
   "acharya-stadium_bengaluru": {
     "name": "Acharya Stadium",
     "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "cb-patel-international-cricket-stadium_surat": {
-    "name": "CB Patel International Cricket Stadium",
-    "city": "Surat",
     "country": "India",
     "timezone": "+05:30"
   },

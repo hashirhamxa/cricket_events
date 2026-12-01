@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-11-30T21:47:31Z",
+  "updatedAt": "2026-12-01T14:27:03Z",
   "source": "cricbuzz",
   "schemaVersion": 1,
   "timezone": "Asia/Karachi",
   "stats": {
-    "totalMatches": 67,
-    "upcomingMatches": 67,
-    "todayMatches": 10,
+    "totalMatches": 63,
+    "upcomingMatches": 63,
+    "todayMatches": 6,
     "tomorrowMatches": 11,
-    "internationalMatches": 10,
+    "internationalMatches": 9,
     "t20LeagueMatches": 14,
-    "domesticMatches": 33,
-    "womenMatches": 10,
+    "domesticMatches": 31,
+    "womenMatches": 9,
     "totalTeams": 1036,
-    "totalSeries": 15,
-    "totalVenues": 28
+    "totalSeries": 14,
+    "totalVenues": 26
   }
 }
