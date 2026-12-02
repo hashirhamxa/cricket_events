@@ -1,57 +1,39 @@
 {
-  "11606": {
-    "id": 11606,
-    "name": "Bangladesh tour of South Africa, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 4
-  },
-  "13441": {
-    "id": 13441,
-    "name": "England Lions tour of South Africa, 2026",
-    "category": "DOMESTIC",
-    "matchCount": 4
-  },
-  "12232": {
-    "id": 12232,
-    "name": "England Women U19 tour of India 2026",
-    "category": "WOMEN",
-    "matchCount": 5
-  },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 36
-  },
-  "12037": {
-    "id": 12037,
-    "name": "International League T20 2026",
-    "category": "T20_LEAGUE",
-    "matchCount": 12
-  },
-  "12420": {
-    "id": 12420,
-    "name": "Syed Mushtaq Ali Trophy Elite 2026",
-    "category": "T20_LEAGUE",
-    "matchCount": 16
-  },
   "11876": {
     "id": 11876,
     "name": "England tour of Australia, 2026",
     "category": "INTERNATIONAL",
     "matchCount": 2
   },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 40
+  },
+  "12037": {
+    "id": 12037,
+    "name": "International League T20 2026",
+    "category": "T20_LEAGUE",
+    "matchCount": 14
+  },
+  "12420": {
+    "id": 12420,
+    "name": "Syed Mushtaq Ali Trophy Elite 2026",
+    "category": "T20_LEAGUE",
+    "matchCount": 14
+  },
   "12717": {
     "id": 12717,
     "name": "Sheffield Shield 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 18
+    "matchCount": 24
   },
   "13140": {
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 18
+    "matchCount": 24
   },
   "12677": {
     "id": 12677,
@@ -63,24 +45,36 @@
     "id": 13607,
     "name": "Super 90 League 2026",
     "category": "DOMESTIC",
-    "matchCount": 10
+    "matchCount": 30
   },
   "12221": {
     "id": 12221,
     "name": "England A Women tour of India 2026",
     "category": "WOMEN",
-    "matchCount": 5
+    "matchCount": 4
+  },
+  "12232": {
+    "id": 12232,
+    "name": "England Women U19 tour of India 2026",
+    "category": "WOMEN",
+    "matchCount": 4
   },
   "13453": {
     "id": 13453,
     "name": "ICC Cricket World Cup Qualifier Play-off 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 10
+    "matchCount": 12
   },
-  "13603": {
-    "id": 13603,
-    "name": "Pakistan Women tour of West Indies, 2026",
-    "category": "WOMEN",
-    "matchCount": 1
+  "13441": {
+    "id": 13441,
+    "name": "England Lions tour of South Africa, 2026",
+    "category": "DOMESTIC",
+    "matchCount": 4
+  },
+  "11606": {
+    "id": 11606,
+    "name": "Bangladesh tour of South Africa, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 2
   }
 }
