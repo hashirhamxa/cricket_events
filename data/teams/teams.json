@@ -13466,5 +13466,18 @@
     "flag": "images/flags/saint-helena.png",
     "primaryColor": null,
     "secondaryColor": null
+  },
+  "4083": {
+    "id": 4083,
+    "name": "Nepal A",
+    "shortName": "NEP A",
+    "country": "Nepal",
+    "category": "DOMESTIC",
+    "imageId": 1140001,
+    "logo": "images/teams/4083.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4083.png",
+    "flag": "images/flags/nepal.png",
+    "primaryColor": null,
+    "secondaryColor": null
   }
 }
