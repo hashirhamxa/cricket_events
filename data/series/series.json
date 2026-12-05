@@ -3,19 +3,13 @@
     "id": 12717,
     "name": "Sheffield Shield 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 18
+    "matchCount": 8
   },
   "13140": {
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 18
-  },
-  "11606": {
-    "id": 11606,
-    "name": "Bangladesh tour of South Africa, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 4
+    "matchCount": 14
   },
   "12037": {
     "id": 12037,
@@ -33,31 +27,7 @@
     "id": 13453,
     "name": "ICC Cricket World Cup Qualifier Play-off 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 12
-  },
-  "13769": {
-    "id": 13769,
-    "name": "Gelephu Men's T20I Series, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 12
-  },
-  "13607": {
-    "id": 13607,
-    "name": "Super 90 League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 16
-  },
-  "12677": {
-    "id": 12677,
-    "name": "Womens Big Bash League 2026",
-    "category": "WOMEN",
-    "matchCount": 2
-  },
-  "12221": {
-    "id": 12221,
-    "name": "England A Women tour of India 2026",
-    "category": "WOMEN",
-    "matchCount": 4
+    "matchCount": 14
   },
   "12232": {
     "id": 12232,
@@ -71,6 +41,12 @@
     "category": "DOMESTIC",
     "matchCount": 2
   },
+  "13607": {
+    "id": 13607,
+    "name": "Super 90 League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 16
+  },
   "12420": {
     "id": 12420,
     "name": "Syed Mushtaq Ali Trophy Elite 2026",
@@ -81,7 +57,25 @@
     "id": 13097,
     "name": "Plunket Shield 2026-27",
     "category": "DOMESTIC",
+    "matchCount": 18
+  },
+  "13769": {
+    "id": 13769,
+    "name": "Gelephu Men's T20I Series, 2026",
+    "category": "INTERNATIONAL",
     "matchCount": 12
+  },
+  "11606": {
+    "id": 11606,
+    "name": "Bangladesh tour of South Africa, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 3
+  },
+  "12221": {
+    "id": 12221,
+    "name": "England A Women tour of India 2026",
+    "category": "WOMEN",
+    "matchCount": 3
   },
   "13603": {
     "id": 13603,
@@ -89,10 +83,34 @@
     "category": "WOMEN",
     "matchCount": 3
   },
+  "11858": {
+    "id": 11858,
+    "name": "New Zealand tour of Australia, 2026-27",
+    "category": "INTERNATIONAL",
+    "matchCount": 3
+  },
+  "12923": {
+    "id": 12923,
+    "name": "India A tour of Nepal, 2026",
+    "category": "DOMESTIC",
+    "matchCount": 2
+  },
+  "11612": {
+    "id": 11612,
+    "name": "England tour of South Africa, 2026-27",
+    "category": "INTERNATIONAL",
+    "matchCount": 3
+  },
   "11784": {
     "id": 11784,
     "name": "India Women tour of South Africa, 2026",
     "category": "WOMEN",
+    "matchCount": 4
+  },
+  "13614": {
+    "id": 13614,
+    "name": "Uzbekistan tour of Singapore, 2026",
+    "category": "INTERNATIONAL",
     "matchCount": 2
   },
   "12552": {
@@ -100,5 +118,11 @@
     "name": "Bangladesh Women tour of New Zealand 2026",
     "category": "WOMEN",
     "matchCount": 1
+  },
+  "13658": {
+    "id": 13658,
+    "name": "ACC Women's U19 Asia Cup 2026",
+    "category": "WOMEN",
+    "matchCount": 2
   }
 }

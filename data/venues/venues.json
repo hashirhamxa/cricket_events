@@ -1,10 +1,4 @@
 {
-  "melbourne-cricket-ground_melbourne": {
-    "name": "Melbourne Cricket Ground",
-    "city": "Melbourne",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
   "sydney-cricket-ground_sydney": {
     "name": "Sydney Cricket Ground",
     "city": "Sydney",
@@ -16,6 +10,12 @@
     "city": "Adelaide",
     "country": "Australia",
     "timezone": "+10:30"
+  },
+  "kingsmead_durban": {
+    "name": "Kingsmead",
+    "city": "Durban",
+    "country": "South Africa",
+    "timezone": "+02:00"
   },
   "supersport-park_centurion": {
     "name": "SuperSport Park",
@@ -29,21 +29,9 @@
     "country": "South Africa",
     "timezone": "+02:00"
   },
-  "kingsmead_durban": {
-    "name": "Kingsmead",
-    "city": "Durban",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "st-georges-park_gqeberha": {
-    "name": "St George's Park",
-    "city": "Gqeberha",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "sharjah-cricket-stadium_sharjah": {
-    "name": "Sharjah Cricket Stadium",
-    "city": "Sharjah",
+  "zayed-cricket-stadium_abu-dhabi": {
+    "name": "Zayed Cricket Stadium",
+    "city": "Abu Dhabi",
     "country": "United Arab Emirates",
     "timezone": "+04:00"
   },
@@ -65,36 +53,6 @@
     "country": "Nepal",
     "timezone": "+05:45"
   },
-  "gelephu-international-cricket-ground_gelephu": {
-    "name": "Gelephu International Cricket Ground",
-    "city": "Gelephu",
-    "country": "Bhutan",
-    "timezone": "+06:00"
-  },
-  "gymkhana-club-ground_nairobi": {
-    "name": "Gymkhana Club Ground",
-    "city": "Nairobi",
-    "country": "Kenya",
-    "timezone": "+03:00"
-  },
-  "north-sydney-oval_sydney": {
-    "name": "North Sydney Oval",
-    "city": "Sydney",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "maharashtra-cricket-association-stadium_pune": {
-    "name": "Maharashtra Cricket Association Stadium",
-    "city": "Pune",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "zayed-cricket-stadium_abu-dhabi": {
-    "name": "Zayed Cricket Stadium",
-    "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
   "cb-patel-international-cricket-stadium_surat": {
     "name": "CB Patel International Cricket Stadium",
     "city": "Surat",
@@ -106,6 +64,12 @@
     "city": "Paarl",
     "country": "South Africa",
     "timezone": "+02:00"
+  },
+  "gymkhana-club-ground_nairobi": {
+    "name": "Gymkhana Club Ground",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "timezone": "+03:00"
   },
   "dubai-international-cricket-stadium_dubai": {
     "name": "Dubai International Cricket Stadium",
@@ -137,6 +101,12 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
+  "gelephu-international-cricket-ground_gelephu": {
+    "name": "Gelephu International Cricket Ground",
+    "city": "Gelephu",
+    "country": "Bhutan",
+    "timezone": "+06:00"
+  },
   "newlands_cape-town": {
     "name": "Newlands",
     "city": "Cape Town",
@@ -155,10 +125,52 @@
     "country": "West Indies",
     "timezone": "-04:00"
   },
+  "perth-stadium_perth": {
+    "name": "Perth Stadium",
+    "city": "Perth",
+    "country": "Australia",
+    "timezone": "+08:00"
+  },
+  "senwes-park_potchefstroom": {
+    "name": "Senwes Park",
+    "city": "Potchefstroom",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "st-georges-park_gqeberha": {
+    "name": "St George's Park",
+    "city": "Gqeberha",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "singapore-national-cricket-ground_singapore": {
+    "name": "Singapore National Cricket Ground",
+    "city": "Singapore",
+    "country": "Singapore",
+    "timezone": "+08:00"
+  },
+  "sharjah-cricket-stadium_sharjah": {
+    "name": "Sharjah Cricket Stadium",
+    "city": "Sharjah",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "diamond-oval_kimberley": {
+    "name": "Diamond Oval",
+    "city": "Kimberley",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
   "saxton-oval_nelson": {
     "name": "Saxton Oval",
     "city": "Nelson",
     "country": "New Zealand",
     "timezone": "+13:00"
+  },
+  "icc-academy-ground-no-2_dubai": {
+    "name": "ICC Academy Ground No 2",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
   }
 }
