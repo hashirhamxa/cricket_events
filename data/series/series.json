@@ -5,23 +5,23 @@
     "category": "DOMESTIC",
     "matchCount": 24
   },
-  "13769": {
-    "id": 13769,
-    "name": "Gelephu Men's T20I Series, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 14
-  },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 38
-  },
   "11606": {
     "id": 11606,
     "name": "Bangladesh tour of South Africa, 2026",
     "category": "INTERNATIONAL",
     "matchCount": 4
+  },
+  "12221": {
+    "id": 12221,
+    "name": "England A Women tour of India 2026",
+    "category": "WOMEN",
+    "matchCount": 4
+  },
+  "13769": {
+    "id": 13769,
+    "name": "Gelephu Men's T20I Series, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 12
   },
   "13607": {
     "id": 13607,
@@ -29,17 +29,17 @@
     "category": "DOMESTIC",
     "matchCount": 18
   },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 32
+  },
   "12037": {
     "id": 12037,
     "name": "International League T20 2026",
     "category": "T20_LEAGUE",
-    "matchCount": 10
-  },
-  "12221": {
-    "id": 12221,
-    "name": "England A Women tour of India 2026",
-    "category": "WOMEN",
-    "matchCount": 4
+    "matchCount": 9
   },
   "13603": {
     "id": 13603,
@@ -112,5 +112,11 @@
     "name": "ACC Women's U19 Asia Cup 2026",
     "category": "WOMEN",
     "matchCount": 6
+  },
+  "12731": {
+    "id": 12731,
+    "name": "Big Bash League 2026-27",
+    "category": "T20_LEAGUE",
+    "matchCount": 1
   }
 }

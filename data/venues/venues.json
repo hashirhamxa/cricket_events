@@ -17,23 +17,23 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
-  "gelephu-international-cricket-ground_gelephu": {
-    "name": "Gelephu International Cricket Ground",
-    "city": "Gelephu",
-    "country": "Bhutan",
-    "timezone": "+06:00"
-  },
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
   "newlands_cape-town": {
     "name": "Newlands",
     "city": "Cape Town",
     "country": "South Africa",
     "timezone": "+02:00"
+  },
+  "wankhede-stadium_mumbai": {
+    "name": "Wankhede Stadium",
+    "city": "Mumbai",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "gelephu-international-cricket-ground_gelephu": {
+    "name": "Gelephu International Cricket Ground",
+    "city": "Gelephu",
+    "country": "Bhutan",
+    "timezone": "+06:00"
   },
   "gymkhana-club-ground_nairobi": {
     "name": "Gymkhana Club Ground",
@@ -41,15 +41,9 @@
     "country": "Kenya",
     "timezone": "+03:00"
   },
-  "zayed-cricket-stadium_abu-dhabi": {
-    "name": "Zayed Cricket Stadium",
-    "city": "Abu Dhabi",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
-  "wankhede-stadium_mumbai": {
-    "name": "Wankhede Stadium",
-    "city": "Mumbai",
+  "acharya-stadium_bengaluru": {
+    "name": "Acharya Stadium",
+    "city": "Bengaluru",
     "country": "India",
     "timezone": "+05:30"
   },
@@ -71,15 +65,15 @@
     "country": "Australia",
     "timezone": "+08:00"
   },
-  "mulpani-cricket-ground_kathmandu": {
-    "name": "Mulpani Cricket Ground",
-    "city": "Kathmandu",
-    "country": "Nepal",
-    "timezone": "+05:45"
-  },
   "tribhuvan-university-international-cricket-ground_kirtipur": {
     "name": "Tribhuvan University International Cricket Ground",
     "city": "Kirtipur",
+    "country": "Nepal",
+    "timezone": "+05:45"
+  },
+  "mulpani-cricket-ground_kathmandu": {
+    "name": "Mulpani Cricket Ground",
+    "city": "Kathmandu",
     "country": "Nepal",
     "timezone": "+05:45"
   },
@@ -125,6 +119,12 @@
     "country": "TBC",
     "timezone": "+05:30"
   },
+  "recreation-ground_oudtshoorn": {
+    "name": "Recreation Ground",
+    "city": "Oudtshoorn",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
   "city-oval_pietermaritzburg": {
     "name": "City Oval",
     "city": "Pietermaritzburg",
@@ -134,12 +134,6 @@
   "polokwane-cricket-club_polokwane": {
     "name": "Polokwane Cricket Club",
     "city": "Polokwane",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "recreation-ground_oudtshoorn": {
-    "name": "Recreation Ground",
-    "city": "Oudtshoorn",
     "country": "South Africa",
     "timezone": "+02:00"
   },
@@ -160,5 +154,11 @@
     "city": "Dubai",
     "country": "United Arab Emirates",
     "timezone": "+04:00"
+  },
+  "ma-chidambaram-stadium_chennai": {
+    "name": "MA Chidambaram Stadium",
+    "city": "Chennai",
+    "country": "India",
+    "timezone": "+05:30"
   }
 }
