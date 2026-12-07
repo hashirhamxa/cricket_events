@@ -5,35 +5,29 @@
     "category": "DOMESTIC",
     "matchCount": 24
   },
-  "13453": {
-    "id": 13453,
-    "name": "ICC Cricket World Cup Qualifier Play-off 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 12
-  },
   "13769": {
     "id": 13769,
     "name": "Gelephu Men's T20I Series, 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 16
-  },
-  "13607": {
-    "id": 13607,
-    "name": "Super 90 League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 20
+    "matchCount": 14
   },
   "13593": {
     "id": 13593,
     "name": "Indian Softball Cricket League 2026",
     "category": "DOMESTIC",
-    "matchCount": 40
+    "matchCount": 38
   },
   "11606": {
     "id": 11606,
     "name": "Bangladesh tour of South Africa, 2026",
     "category": "INTERNATIONAL",
     "matchCount": 4
+  },
+  "13607": {
+    "id": 13607,
+    "name": "Super 90 League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 18
   },
   "12037": {
     "id": 12037,
@@ -58,6 +52,12 @@
     "name": "New Zealand tour of Australia, 2026-27",
     "category": "INTERNATIONAL",
     "matchCount": 6
+  },
+  "13453": {
+    "id": 13453,
+    "name": "ICC Cricket World Cup Qualifier Play-off 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 8
   },
   "12923": {
     "id": 12923,
