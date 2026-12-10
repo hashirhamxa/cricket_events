@@ -3,7 +3,7 @@
     "id": 11858,
     "name": "New Zealand tour of Australia, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 10
+    "matchCount": 8
   },
   "11612": {
     "id": 11612,
@@ -15,61 +15,7 @@
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 16
-  },
-  "11784": {
-    "id": 11784,
-    "name": "India Women tour of South Africa, 2026",
-    "category": "WOMEN",
-    "matchCount": 8
-  },
-  "13769": {
-    "id": 13769,
-    "name": "Gelephu Men's T20I Series, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 12
-  },
-  "13614": {
-    "id": 13614,
-    "name": "Uzbekistan tour of Singapore, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 6
-  },
-  "13607": {
-    "id": 13607,
-    "name": "Super 90 League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 18
-  },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 39
-  },
-  "12037": {
-    "id": 12037,
-    "name": "International League T20 2026",
-    "category": "T20_LEAGUE",
-    "matchCount": 12
-  },
-  "13771": {
-    "id": 13771,
-    "name": "Cambodia tour of Indonesia, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 8
-  },
-  "12552": {
-    "id": 12552,
-    "name": "Bangladesh Women tour of New Zealand 2026",
-    "category": "WOMEN",
-    "matchCount": 4
-  },
-  "13453": {
-    "id": 13453,
-    "name": "ICC Cricket World Cup Qualifier Play-off 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 12
+    "matchCount": 14
   },
   "13150": {
     "id": 13150,
@@ -83,6 +29,24 @@
     "category": "DOMESTIC",
     "matchCount": 8
   },
+  "11784": {
+    "id": 11784,
+    "name": "India Women tour of South Africa, 2026",
+    "category": "WOMEN",
+    "matchCount": 6
+  },
+  "12037": {
+    "id": 12037,
+    "name": "International League T20 2026",
+    "category": "T20_LEAGUE",
+    "matchCount": 12
+  },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 34
+  },
   "11606": {
     "id": 11606,
     "name": "Bangladesh tour of South Africa, 2026",
@@ -95,17 +59,53 @@
     "category": "WOMEN",
     "matchCount": 4
   },
+  "13771": {
+    "id": 13771,
+    "name": "Cambodia tour of Indonesia, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 8
+  },
+  "13769": {
+    "id": 13769,
+    "name": "Gelephu Men's T20I Series, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 10
+  },
   "13658": {
     "id": 13658,
     "name": "ACC Women's U19 Asia Cup 2026",
     "category": "WOMEN",
-    "matchCount": 12
+    "matchCount": 16
+  },
+  "13607": {
+    "id": 13607,
+    "name": "Super 90 League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 10
   },
   "12221": {
     "id": 12221,
     "name": "England A Women tour of India 2026",
     "category": "WOMEN",
+    "matchCount": 4
+  },
+  "13614": {
+    "id": 13614,
+    "name": "Uzbekistan tour of Singapore, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 4
+  },
+  "12552": {
+    "id": 12552,
+    "name": "Bangladesh Women tour of New Zealand 2026",
+    "category": "WOMEN",
     "matchCount": 2
+  },
+  "13453": {
+    "id": 13453,
+    "name": "ICC Cricket World Cup Qualifier Play-off 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 12
   },
   "12731": {
     "id": 12731,
@@ -130,5 +130,17 @@
     "name": "Sri Lanka tour of India, 2026",
     "category": "INTERNATIONAL",
     "matchCount": 2
+  },
+  "12442": {
+    "id": 12442,
+    "name": "Vijay Hazare Trophy Elite 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 32
+  },
+  "12444": {
+    "id": 12444,
+    "name": "Vijay Hazare Trophy Plate 2026",
+    "category": "DOMESTIC",
+    "matchCount": 6
   }
 }
