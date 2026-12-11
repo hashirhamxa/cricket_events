@@ -1,13 +1,37 @@
 {
+  "saxton-oval_nelson": {
+    "name": "Saxton Oval",
+    "city": "Nelson",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
   "perth-stadium_perth": {
     "name": "Perth Stadium",
     "city": "Perth",
     "country": "Australia",
     "timezone": "+08:00"
   },
-  "kingsmead_durban": {
-    "name": "Kingsmead",
-    "city": "Durban",
+  "mulpani-cricket-ground_kathmandu": {
+    "name": "Mulpani Cricket Ground",
+    "city": "Kathmandu",
+    "country": "Nepal",
+    "timezone": "+05:45"
+  },
+  "tribhuvan-university-international-cricket-ground_kirtipur": {
+    "name": "Tribhuvan University International Cricket Ground",
+    "city": "Kirtipur",
+    "country": "Nepal",
+    "timezone": "+05:45"
+  },
+  "icc-academy-ground-no-2_dubai": {
+    "name": "ICC Academy Ground No 2",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "st-georges-park_gqeberha": {
+    "name": "St George's Park",
+    "city": "Gqeberha",
     "country": "South Africa",
     "timezone": "+02:00"
   },
@@ -17,21 +41,15 @@
     "country": "South Africa",
     "timezone": "+02:00"
   },
-  "tbc_tbc": {
-    "name": "TBC",
-    "city": "TBC",
-    "country": "TBC",
-    "timezone": "+05:30"
+  "walter-milton-oval_johannesburg": {
+    "name": "Walter Milton Oval",
+    "city": "Johannesburg",
+    "country": "South Africa",
+    "timezone": "+02:00"
   },
   "city-oval_pietermaritzburg": {
     "name": "City Oval",
     "city": "Pietermaritzburg",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "polokwane-cricket-club_polokwane": {
-    "name": "Polokwane Cricket Club",
-    "city": "Polokwane",
     "country": "South Africa",
     "timezone": "+02:00"
   },
@@ -41,23 +59,29 @@
     "country": "South Africa",
     "timezone": "+02:00"
   },
+  "polokwane-cricket-club_polokwane": {
+    "name": "Polokwane Cricket Club",
+    "city": "Polokwane",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
   "lc-de-villiers-oval_pretoria": {
     "name": "LC de Villiers Oval",
     "city": "Pretoria",
     "country": "South Africa",
     "timezone": "+02:00"
   },
-  "st-georges-park_gqeberha": {
-    "name": "St George's Park",
-    "city": "Gqeberha",
-    "country": "South Africa",
-    "timezone": "+02:00"
+  "gelephu-international-cricket-ground_gelephu": {
+    "name": "Gelephu International Cricket Ground",
+    "city": "Gelephu",
+    "country": "Bhutan",
+    "timezone": "+06:00"
   },
-  "dubai-international-cricket-stadium_dubai": {
-    "name": "Dubai International Cricket Stadium",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
+  "gymkhana-club-ground_nairobi": {
+    "name": "Gymkhana Club Ground",
+    "city": "Nairobi",
+    "country": "Kenya",
+    "timezone": "+03:00"
   },
   "acharya-stadium_bengaluru": {
     "name": "Acharya Stadium",
@@ -65,9 +89,27 @@
     "country": "India",
     "timezone": "+05:30"
   },
-  "diamond-oval_kimberley": {
-    "name": "Diamond Oval",
-    "city": "Kimberley",
+  "ma-chidambaram-stadium_chennai": {
+    "name": "MA Chidambaram Stadium",
+    "city": "Chennai",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "tbc_tbc": {
+    "name": "TBC",
+    "city": "TBC",
+    "country": "TBC",
+    "timezone": "+05:30"
+  },
+  "dubai-international-cricket-stadium_dubai": {
+    "name": "Dubai International Cricket Stadium",
+    "city": "Dubai",
+    "country": "United Arab Emirates",
+    "timezone": "+04:00"
+  },
+  "willowmoore-park_benoni": {
+    "name": "Willowmoore Park",
+    "city": "Benoni",
     "country": "South Africa",
     "timezone": "+02:00"
   },
@@ -83,72 +125,6 @@
     "country": "Indonesia",
     "timezone": "+07:00"
   },
-  "gelephu-international-cricket-ground_gelephu": {
-    "name": "Gelephu International Cricket Ground",
-    "city": "Gelephu",
-    "country": "Bhutan",
-    "timezone": "+06:00"
-  },
-  "icc-academy-ground-no-2_dubai": {
-    "name": "ICC Academy Ground No 2",
-    "city": "Dubai",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
-  "gymkhana-club-ground_nairobi": {
-    "name": "Gymkhana Club Ground",
-    "city": "Nairobi",
-    "country": "Kenya",
-    "timezone": "+03:00"
-  },
-  "wankhede-stadium_mumbai": {
-    "name": "Wankhede Stadium",
-    "city": "Mumbai",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "singapore-national-cricket-ground_singapore": {
-    "name": "Singapore National Cricket Ground",
-    "city": "Singapore",
-    "country": "Singapore",
-    "timezone": "+08:00"
-  },
-  "sharjah-cricket-stadium_sharjah": {
-    "name": "Sharjah Cricket Stadium",
-    "city": "Sharjah",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
-  },
-  "saxton-oval_nelson": {
-    "name": "Saxton Oval",
-    "city": "Nelson",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "mulpani-cricket-ground_kathmandu": {
-    "name": "Mulpani Cricket Ground",
-    "city": "Kathmandu",
-    "country": "Nepal",
-    "timezone": "+05:45"
-  },
-  "tribhuvan-university-international-cricket-ground_kirtipur": {
-    "name": "Tribhuvan University International Cricket Ground",
-    "city": "Kirtipur",
-    "country": "Nepal",
-    "timezone": "+05:45"
-  },
-  "ma-chidambaram-stadium_chennai": {
-    "name": "MA Chidambaram Stadium",
-    "city": "Chennai",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "willowmoore-park_benoni": {
-    "name": "Willowmoore Park",
-    "city": "Benoni",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
   "aca-vdca-cricket-stadium_visakhapatnam": {
     "name": "ACA-VDCA Cricket Stadium",
     "city": "Visakhapatnam",
@@ -161,20 +137,74 @@
     "country": "United Arab Emirates",
     "timezone": "+04:00"
   },
+  "singapore-national-cricket-ground_singapore": {
+    "name": "Singapore National Cricket Ground",
+    "city": "Singapore",
+    "country": "Singapore",
+    "timezone": "+08:00"
+  },
   "supersport-park_centurion": {
     "name": "SuperSport Park",
     "city": "Centurion",
     "country": "South Africa",
     "timezone": "+02:00"
   },
-  "gujarat-college-ground_ahmedabad": {
-    "name": "Gujarat College Ground",
+  "gokulbhai-somabhai-patel-stadium_nadiad": {
+    "name": "Gokulbhai Somabhai Patel Stadium",
+    "city": "Nadiad",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "narendra-modi-stadium-b-ground_ahmedabad": {
+    "name": "Narendra Modi Stadium B Ground",
     "city": "Ahmedabad",
     "country": "India",
     "timezone": "+05:30"
   },
-  "sanosara-cricket-ground-a_rajkot": {
-    "name": "Sanosara Cricket Ground A",
+  "ksca-cricket-2-ground_alur": {
+    "name": "KSCA Cricket (2) Ground",
+    "city": "Alur",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "niranjan-shah-stadium-c_rajkot": {
+    "name": "Niranjan Shah Stadium C",
+    "city": "Rajkot",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "adsa-railways-cricket-ground_ahmedabad": {
+    "name": "ADSA Railways Cricket Ground",
+    "city": "Ahmedabad",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "bcci-centre-of-excellence-ground-1_bengaluru": {
+    "name": "BCCI Centre of Excellence Ground 1",
+    "city": "Bengaluru",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "ksca-cricket-3-ground_alur": {
+    "name": "KSCA Cricket (3) Ground",
+    "city": "Alur",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "usha-martin-ground_ranchi": {
+    "name": "Usha Martin Ground",
+    "city": "Ranchi",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "niranjan-shah-stadium-khandheri_rajkot": {
+    "name": "Niranjan Shah Stadium, Khandheri",
+    "city": "Rajkot",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "sanosara-cricket-ground-b_rajkot": {
+    "name": "Sanosara Cricket Ground B",
     "city": "Rajkot",
     "country": "India",
     "timezone": "+05:30"
@@ -203,62 +233,14 @@
     "country": "India",
     "timezone": "+05:30"
   },
-  "adsa-railways-cricket-ground_ahmedabad": {
-    "name": "ADSA Railways Cricket Ground",
+  "gujarat-college-ground_ahmedabad": {
+    "name": "Gujarat College Ground",
     "city": "Ahmedabad",
     "country": "India",
     "timezone": "+05:30"
   },
-  "gokulbhai-somabhai-patel-stadium_nadiad": {
-    "name": "Gokulbhai Somabhai Patel Stadium",
-    "city": "Nadiad",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "narendra-modi-stadium-b-ground_ahmedabad": {
-    "name": "Narendra Modi Stadium B Ground",
-    "city": "Ahmedabad",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "ksca-cricket-2-ground_alur": {
-    "name": "KSCA Cricket (2) Ground",
-    "city": "Alur",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "niranjan-shah-stadium-c_rajkot": {
-    "name": "Niranjan Shah Stadium C",
-    "city": "Rajkot",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "bcci-centre-of-excellence-ground-1_bengaluru": {
-    "name": "BCCI Centre of Excellence Ground 1",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "ksca-cricket-3-ground_alur": {
-    "name": "KSCA Cricket (3) Ground",
-    "city": "Alur",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "sanosara-cricket-ground-b_rajkot": {
-    "name": "Sanosara Cricket Ground B",
-    "city": "Rajkot",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "usha-martin-ground_ranchi": {
-    "name": "Usha Martin Ground",
-    "city": "Ranchi",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "niranjan-shah-stadium-khandheri_rajkot": {
-    "name": "Niranjan Shah Stadium, Khandheri",
+  "sanosara-cricket-ground-a_rajkot": {
+    "name": "Sanosara Cricket Ground A",
     "city": "Rajkot",
     "country": "India",
     "timezone": "+05:30"
@@ -278,6 +260,66 @@
   "emerald-high-school-ground_indore": {
     "name": "Emerald High School Ground",
     "city": "Indore",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "wankhede-stadium_mumbai": {
+    "name": "Wankhede Stadium",
+    "city": "Mumbai",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "mclean-park_napier": {
+    "name": "McLean Park",
+    "city": "Napier",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "university-oval_dunedin": {
+    "name": "University Oval",
+    "city": "Dunedin",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "hagley-oval_christchurch": {
+    "name": "Hagley Oval",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "hnry-stadium_wellington": {
+    "name": "Hnry Stadium",
+    "city": "Wellington",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "rangiri-dambulla-international-stadium_dambulla": {
+    "name": "Rangiri Dambulla International Stadium",
+    "city": "Dambulla",
+    "country": "Sri Lanka",
+    "timezone": "+05:30"
+  },
+  "the-gabba_brisbane": {
+    "name": "The Gabba",
+    "city": "Brisbane",
+    "country": "Australia",
+    "timezone": "+10:00"
+  },
+  "boland-park_paarl": {
+    "name": "Boland Park",
+    "city": "Paarl",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "manuka-oval_canberra": {
+    "name": "Manuka Oval",
+    "city": "Canberra",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
+  "mchinnaswamy-stadium_bengaluru": {
+    "name": "M.Chinnaswamy Stadium",
+    "city": "Bengaluru",
     "country": "India",
     "timezone": "+05:30"
   }
