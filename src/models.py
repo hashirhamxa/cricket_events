@@ -53,6 +53,8 @@ class NormalizedMatch(BaseModel):
     category: str = "OTHER"
 
     matchDesc: str
+    matchRound: Optional[str] = None
+    eventName: Optional[str] = None
     format: str
 
     teamAId: int
@@ -86,6 +88,8 @@ class NormalizedMatch(BaseModel):
             self.teamALogoUrl = f"{TEAM_IMAGES_RAW_BASE_URL}/{self.teamAId}.png"
         if self.teamBId and not self.teamBLogoUrl:
             self.teamBLogoUrl = f"{TEAM_IMAGES_RAW_BASE_URL}/{self.teamBId}.png"
+        if not self.eventName and self.teamAName and self.teamBName:
+            self.eventName = f"{self.teamAName} vs {self.teamBName}".strip()
         return self
 
 

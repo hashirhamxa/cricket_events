@@ -577,7 +577,7 @@ def generate_match_card(
     # --------------------------------------------------------------------------
     header_cy = 145
     series_name = (m.get("seriesName") or theme.name).upper().strip()
-    match_desc = (m.get("matchDesc") or "").strip().upper()
+    match_desc = (m.get("matchRound") or m.get("matchDesc") or "").strip().upper()
     match_format = (m.get("format") or "").strip().upper()
 
     # Calculate Header Typography

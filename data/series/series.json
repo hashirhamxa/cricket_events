@@ -5,23 +5,11 @@
     "category": "DOMESTIC",
     "matchCount": 24
   },
-  "12552": {
-    "id": 12552,
-    "name": "Bangladesh Women tour of New Zealand 2026",
-    "category": "WOMEN",
-    "matchCount": 4
-  },
   "13453": {
     "id": 13453,
     "name": "ICC Cricket World Cup Qualifier Play-off 2026",
     "category": "INTERNATIONAL",
     "matchCount": 12
-  },
-  "13770": {
-    "id": 13770,
-    "name": "Bhutan T20I Tri-Series, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 16
   },
   "13587": {
     "id": 13587,
@@ -33,7 +21,13 @@
     "id": 13658,
     "name": "ACC Women's U19 Asia Cup 2026",
     "category": "WOMEN",
-    "matchCount": 12
+    "matchCount": 11
+  },
+  "13770": {
+    "id": 13770,
+    "name": "Bhutan T20I Tri-Series, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 14
   },
   "12731": {
     "id": 12731,
@@ -95,23 +89,29 @@
     "category": "INTERNATIONAL",
     "matchCount": 6
   },
-  "11612": {
-    "id": 11612,
-    "name": "England tour of South Africa, 2026-27",
-    "category": "INTERNATIONAL",
-    "matchCount": 6
-  },
   "13140": {
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
     "matchCount": 24
   },
+  "11612": {
+    "id": 11612,
+    "name": "England tour of South Africa, 2026-27",
+    "category": "INTERNATIONAL",
+    "matchCount": 6
+  },
   "13150": {
     "id": 13150,
     "name": "CSA Three-Day Series Division Two 2026-27",
     "category": "DOMESTIC",
     "matchCount": 18
+  },
+  "12552": {
+    "id": 12552,
+    "name": "Bangladesh Women tour of New Zealand 2026",
+    "category": "WOMEN",
+    "matchCount": 2
   },
   "13441": {
     "id": 13441,

@@ -80,6 +80,9 @@ def test_normalize_match_valid():
     assert match.venue == "Yeonhui Cricket Ground"
     assert match.category == "INTERNATIONAL"
     assert match.format == "T20"
+    assert match.eventName == "South Korea vs Indonesia"
+    assert match.matchDesc == "South Korea vs Indonesia"
+    assert match.matchRound == "3rd T20I"
 
 
 def test_normalize_match_invalid_teams():

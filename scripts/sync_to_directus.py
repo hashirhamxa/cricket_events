@@ -135,10 +135,10 @@ def sync_single_event(args):
     event_slug = str(ev.get('id') or ev.get('sourceMatchId') or '')
     home_name = ev.get('teamAName', '').strip()
     away_name = ev.get('teamBName', '').strip()
-    event_name = f"{home_name} vs {away_name}".strip()
+    event_name = (ev.get('eventName') or f"{home_name} vs {away_name}").strip()
     
     series_name = ev.get('seriesName', '').strip()
-    match_desc = ev.get('matchDesc', '').strip()
+    match_desc = (ev.get('matchRound') or ev.get('matchDesc') or '').strip()
     
     # Description formatting
     if series_name and match_desc:

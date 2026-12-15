@@ -78,7 +78,7 @@ class CricketNormalizer:
             raw_cat = raw_match.get("seriesCategory") or raw_match.get("category")
             category = self.normalize_category(raw_cat)
 
-            match_desc = (raw_match.get("matchDesc") or raw_match.get("text") or "Match").strip()
+            match_round = (raw_match.get("matchDesc") or raw_match.get("text") or "Match").strip()
             match_format = self.normalize_format(raw_match.get("matchFormat") or raw_match.get("format"))
 
             # Team 1 (Team A)
@@ -92,6 +92,8 @@ class CricketNormalizer:
             team_b_id = int(t2.get("teamId") or 0)
             team_b_name = (t2.get("teamName") or "Team B").strip()
             team_b_short = (t2.get("teamSName") or team_b_name[:3]).strip().upper()
+
+            event_name = f"{team_a_name} vs {team_b_name}".strip()
 
             if team_a_id == 0 or team_b_id == 0:
                 logger.warning(f"Match {match_id} skipped: invalid team IDs ({team_a_id}, {team_b_id})")
@@ -142,7 +144,9 @@ class CricketNormalizer:
                 seriesId=series_id,
                 seriesName=series_name,
                 category=category,
-                matchDesc=match_desc,
+                matchDesc=event_name,
+                matchRound=match_round,
+                eventName=event_name,
                 format=match_format,
                 teamAId=team_a_id,
                 teamBId=team_b_id,
