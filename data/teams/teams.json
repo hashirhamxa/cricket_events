@@ -13505,5 +13505,70 @@
     "flag": null,
     "primaryColor": null,
     "secondaryColor": null
+  },
+  "4084": {
+    "id": 4084,
+    "name": "Akcel United Kabul",
+    "shortName": "AUK",
+    "country": "Afghanistan",
+    "category": "T20_LEAGUE",
+    "imageId": 174284,
+    "logo": "images/teams/4084.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4084.png",
+    "flag": "images/flags/afghanistan.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4085": {
+    "id": 4085,
+    "name": "Kandahar Warriors",
+    "shortName": "KDW",
+    "country": "Afghanistan",
+    "category": "T20_LEAGUE",
+    "imageId": 174284,
+    "logo": "images/teams/4085.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4085.png",
+    "flag": "images/flags/afghanistan.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4086": {
+    "id": 4086,
+    "name": "Nangarhar Cosmic",
+    "shortName": "NGC",
+    "country": "Afghanistan",
+    "category": "T20_LEAGUE",
+    "imageId": 174284,
+    "logo": "images/teams/4086.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4086.png",
+    "flag": "images/flags/afghanistan.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4087": {
+    "id": 4087,
+    "name": "Team Balkh",
+    "shortName": "TBL",
+    "country": "Afghanistan",
+    "category": "T20_LEAGUE",
+    "imageId": 174284,
+    "logo": "images/teams/4087.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4087.png",
+    "flag": "images/flags/afghanistan.png",
+    "primaryColor": null,
+    "secondaryColor": null
+  },
+  "4088": {
+    "id": 4088,
+    "name": "Team Paktia",
+    "shortName": "TPK",
+    "country": "Afghanistan",
+    "category": "T20_LEAGUE",
+    "imageId": 174284,
+    "logo": "images/teams/4088.png",
+    "logoUrl": "https://raw.githubusercontent.com/hashirhamxa/cricket_events/master/images/teams/4088.png",
+    "flag": "images/flags/afghanistan.png",
+    "primaryColor": null,
+    "secondaryColor": null
   }
 }

@@ -1,81 +1,15 @@
 {
-  "13097": {
-    "id": 13097,
-    "name": "Plunket Shield 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 12
-  },
   "11858": {
     "id": 11858,
     "name": "New Zealand tour of Australia, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 10
+    "matchCount": 8
   },
   "13453": {
     "id": 13453,
     "name": "ICC Cricket World Cup Qualifier Play-off 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 16
-  },
-  "13140": {
-    "id": 13140,
-    "name": "CSA Four-Day Series Division One 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 32
-  },
-  "11612": {
-    "id": 11612,
-    "name": "England tour of South Africa, 2026-27",
-    "category": "INTERNATIONAL",
     "matchCount": 10
-  },
-  "13150": {
-    "id": 13150,
-    "name": "CSA Three-Day Series Division Two 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 18
-  },
-  "12731": {
-    "id": 12731,
-    "name": "Big Bash League 2026-27",
-    "category": "T20_LEAGUE",
-    "matchCount": 10
-  },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 40
-  },
-  "13431": {
-    "id": 13431,
-    "name": "Mali tour of Gambia, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 2
-  },
-  "12037": {
-    "id": 12037,
-    "name": "International League T20 2026",
-    "category": "T20_LEAGUE",
-    "matchCount": 6
-  },
-  "13603": {
-    "id": 13603,
-    "name": "Pakistan Women tour of West Indies, 2026",
-    "category": "WOMEN",
-    "matchCount": 4
-  },
-  "12552": {
-    "id": 12552,
-    "name": "Bangladesh Women tour of New Zealand 2026",
-    "category": "WOMEN",
-    "matchCount": 4
-  },
-  "13770": {
-    "id": 13770,
-    "name": "Bhutan T20I Tri-Series, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 8
   },
   "13587": {
     "id": 13587,
@@ -83,17 +17,65 @@
     "category": "WOMEN",
     "matchCount": 4
   },
-  "13658": {
-    "id": 13658,
-    "name": "ACC Women's U19 Asia Cup 2026",
-    "category": "WOMEN",
+  "13778": {
+    "id": 13778,
+    "name": "Thailand T20I Tri-Series, 2026",
+    "category": "INTERNATIONAL",
+    "matchCount": 12
+  },
+  "13770": {
+    "id": 13770,
+    "name": "Bhutan T20I Tri-Series, 2026",
+    "category": "INTERNATIONAL",
     "matchCount": 6
+  },
+  "13140": {
+    "id": 13140,
+    "name": "CSA Four-Day Series Division One 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 24
+  },
+  "11612": {
+    "id": 11612,
+    "name": "England tour of South Africa, 2026-27",
+    "category": "INTERNATIONAL",
+    "matchCount": 8
+  },
+  "13150": {
+    "id": 13150,
+    "name": "CSA Three-Day Series Division Two 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 12
   },
   "13441": {
     "id": 13441,
     "name": "England Lions tour of South Africa, 2026",
     "category": "DOMESTIC",
     "matchCount": 8
+  },
+  "12731": {
+    "id": 12731,
+    "name": "Big Bash League 2026-27",
+    "category": "T20_LEAGUE",
+    "matchCount": 10
+  },
+  "13658": {
+    "id": 13658,
+    "name": "ACC Women's U19 Asia Cup 2026",
+    "category": "WOMEN",
+    "matchCount": 4
+  },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 40
+  },
+  "12037": {
+    "id": 12037,
+    "name": "International League T20 2026",
+    "category": "T20_LEAGUE",
+    "matchCount": 4
   },
   "12442": {
     "id": 12442,
@@ -111,24 +93,36 @@
     "id": 12221,
     "name": "England A Women tour of India 2026",
     "category": "WOMEN",
-    "matchCount": 6
+    "matchCount": 8
   },
   "11913": {
     "id": 11913,
     "name": "Sri Lanka tour of India, 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 2
+    "matchCount": 4
   },
   "11784": {
     "id": 11784,
     "name": "India Women tour of South Africa, 2026",
     "category": "WOMEN",
-    "matchCount": 2
+    "matchCount": 4
   },
   "13160": {
     "id": 13160,
     "name": "CSA Provincial One-Day Challenge Division Two 2026-27",
     "category": "DOMESTIC",
     "matchCount": 6
+  },
+  "13603": {
+    "id": 13603,
+    "name": "Pakistan Women tour of West Indies, 2026",
+    "category": "WOMEN",
+    "matchCount": 2
+  },
+  "12552": {
+    "id": 12552,
+    "name": "Bangladesh Women tour of New Zealand 2026",
+    "category": "WOMEN",
+    "matchCount": 2
   }
 }
