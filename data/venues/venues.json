@@ -1,10 +1,4 @@
 {
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
   "terdthai-cricket-ground_bangkok": {
     "name": "Terdthai Cricket Ground",
     "city": "Bangkok",
@@ -16,6 +10,12 @@
     "city": "Sydney",
     "country": "Australia",
     "timezone": "+11:00"
+  },
+  "acharya-stadium_bengaluru": {
+    "name": "Acharya Stadium",
+    "city": "Bengaluru",
+    "country": "India",
+    "timezone": "+05:30"
   },
   "mangaung-oval_bloemfontein": {
     "name": "Mangaung Oval",
@@ -167,9 +167,21 @@
     "country": "Australia",
     "timezone": "+11:00"
   },
+  "perth-stadium_perth": {
+    "name": "Perth Stadium",
+    "city": "Perth",
+    "country": "Australia",
+    "timezone": "+08:00"
+  },
   "supersport-park_centurion": {
     "name": "SuperSport Park",
     "city": "Centurion",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "willowmoore-park_benoni": {
+    "name": "Willowmoore Park",
+    "city": "Benoni",
     "country": "South Africa",
     "timezone": "+02:00"
   },
@@ -190,12 +202,6 @@
     "city": "Kolkata",
     "country": "India",
     "timezone": "+05:30"
-  },
-  "perth-stadium_perth": {
-    "name": "Perth Stadium",
-    "city": "Perth",
-    "country": "Australia",
-    "timezone": "+08:00"
   },
   "fitzherbert-park_palmerston-north": {
     "name": "Fitzherbert Park",
@@ -226,12 +232,6 @@
     "city": "Sharjah",
     "country": "United Arab Emirates",
     "timezone": "+04:00"
-  },
-  "willowmoore-park_benoni": {
-    "name": "Willowmoore Park",
-    "city": "Benoni",
-    "country": "South Africa",
-    "timezone": "+02:00"
   },
   "udayana-cricket-ground_bali": {
     "name": "Udayana Cricket Ground",
