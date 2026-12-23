@@ -1,22 +1,4 @@
 {
-  "bay-oval_mount-maunganui": {
-    "name": "Bay Oval",
-    "city": "Mount Maunganui",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "terdthai-cricket-ground_bangkok": {
-    "name": "Terdthai Cricket Ground",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "timezone": "+07:00"
-  },
-  "adelaide-oval_adelaide": {
-    "name": "Adelaide Oval",
-    "city": "Adelaide",
-    "country": "Australia",
-    "timezone": "+10:30"
-  },
   "acharya-stadium_bengaluru": {
     "name": "Acharya Stadium",
     "city": "Bengaluru",
@@ -149,6 +131,12 @@
     "country": "India",
     "timezone": "+05:30"
   },
+  "terdthai-cricket-ground_bangkok": {
+    "name": "Terdthai Cricket Ground",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "+07:00"
+  },
   "melbourne-cricket-ground_melbourne": {
     "name": "Melbourne Cricket Ground",
     "city": "Melbourne",
@@ -227,16 +215,40 @@
     "country": "India",
     "timezone": "+05:30"
   },
+  "newlands_cape-town": {
+    "name": "Newlands",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "eden-gardens_kolkata": {
+    "name": "Eden Gardens",
+    "city": "Kolkata",
+    "country": "India",
+    "timezone": "+05:30"
+  },
   "the-gabba_brisbane": {
     "name": "The Gabba",
     "city": "Brisbane",
     "country": "Australia",
     "timezone": "+10:00"
   },
+  "bellerive-oval_hobart": {
+    "name": "Bellerive Oval",
+    "city": "Hobart",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
   "udayana-cricket-ground_bali": {
     "name": "Udayana Cricket Ground",
     "city": "Bali",
     "country": "Indonesia",
     "timezone": "+07:00"
+  },
+  "francis-plain-oval-saint-helena_francis": {
+    "name": "Francis Plain Oval, Saint Helena",
+    "city": "Francis",
+    "country": "Saint Helena",
+    "timezone": "+00:00"
   }
 }
