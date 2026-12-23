@@ -1,45 +1,27 @@
 {
-  "terdthai-cricket-ground_bangkok": {
-    "name": "Terdthai Cricket Ground",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "timezone": "+07:00"
-  },
-  "sydney-cricket-ground_sydney": {
-    "name": "Sydney Cricket Ground",
-    "city": "Sydney",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "mangaung-oval_bloemfontein": {
-    "name": "Mangaung Oval",
-    "city": "Bloemfontein",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "niranjan-shah-stadium-khandheri_rajkot": {
-    "name": "Niranjan Shah Stadium, Khandheri",
-    "city": "Rajkot",
-    "country": "India",
-    "timezone": "+05:30"
-  },
   "bay-oval_mount-maunganui": {
     "name": "Bay Oval",
     "city": "Mount Maunganui",
     "country": "New Zealand",
     "timezone": "+13:00"
   },
+  "terdthai-cricket-ground_bangkok": {
+    "name": "Terdthai Cricket Ground",
+    "city": "Bangkok",
+    "country": "Thailand",
+    "timezone": "+07:00"
+  },
   "adelaide-oval_adelaide": {
     "name": "Adelaide Oval",
     "city": "Adelaide",
     "country": "Australia",
     "timezone": "+10:30"
+  },
+  "acharya-stadium_bengaluru": {
+    "name": "Acharya Stadium",
+    "city": "Bengaluru",
+    "country": "India",
+    "timezone": "+05:30"
   },
   "jsca-international-stadium-complex_ranchi": {
     "name": "JSCA International Stadium Complex",
@@ -107,6 +89,12 @@
     "country": "India",
     "timezone": "+05:30"
   },
+  "niranjan-shah-stadium-khandheri_rajkot": {
+    "name": "Niranjan Shah Stadium, Khandheri",
+    "city": "Rajkot",
+    "country": "India",
+    "timezone": "+05:30"
+  },
   "niranjan-shah-stadium-c_rajkot": {
     "name": "Niranjan Shah Stadium C",
     "city": "Rajkot",
@@ -167,6 +155,12 @@
     "country": "Australia",
     "timezone": "+11:00"
   },
+  "sydney-cricket-ground_sydney": {
+    "name": "Sydney Cricket Ground",
+    "city": "Sydney",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
   "perth-stadium_perth": {
     "name": "Perth Stadium",
     "city": "Perth",
@@ -184,24 +178,6 @@
     "city": "Benoni",
     "country": "South Africa",
     "timezone": "+02:00"
-  },
-  "maharashtra-cricket-association-stadium_pune": {
-    "name": "Maharashtra Cricket Association Stadium",
-    "city": "Pune",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "newlands_cape-town": {
-    "name": "Newlands",
-    "city": "Cape Town",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "eden-gardens_kolkata": {
-    "name": "Eden Gardens",
-    "city": "Kolkata",
-    "country": "India",
-    "timezone": "+05:30"
   },
   "fitzherbert-park_palmerston-north": {
     "name": "Fitzherbert Park",
@@ -221,28 +197,46 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
+  "senwes-park_potchefstroom": {
+    "name": "Senwes Park",
+    "city": "Potchefstroom",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "mangaung-oval_bloemfontein": {
+    "name": "Mangaung Oval",
+    "city": "Bloemfontein",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "boland-park_paarl": {
+    "name": "Boland Park",
+    "city": "Paarl",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
   "sydney-showground-stadium_sydney": {
     "name": "Sydney Showground Stadium",
     "city": "Sydney",
     "country": "Australia",
     "timezone": "+11:00"
   },
-  "sharjah-cricket-stadium_sharjah": {
-    "name": "Sharjah Cricket Stadium",
-    "city": "Sharjah",
-    "country": "United Arab Emirates",
-    "timezone": "+04:00"
+  "maharashtra-cricket-association-stadium_pune": {
+    "name": "Maharashtra Cricket Association Stadium",
+    "city": "Pune",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "the-gabba_brisbane": {
+    "name": "The Gabba",
+    "city": "Brisbane",
+    "country": "Australia",
+    "timezone": "+10:00"
   },
   "udayana-cricket-ground_bali": {
     "name": "Udayana Cricket Ground",
     "city": "Bali",
     "country": "Indonesia",
     "timezone": "+07:00"
-  },
-  "senwes-park_potchefstroom": {
-    "name": "Senwes Park",
-    "city": "Potchefstroom",
-    "country": "South Africa",
-    "timezone": "+02:00"
   }
 }
