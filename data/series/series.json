@@ -3,25 +3,7 @@
     "id": 13593,
     "name": "Indian Softball Cricket League 2026",
     "category": "DOMESTIC",
-    "matchCount": 24
-  },
-  "12442": {
-    "id": 12442,
-    "name": "Vijay Hazare Trophy Elite 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 64
-  },
-  "12444": {
-    "id": 12444,
-    "name": "Vijay Hazare Trophy Plate 2026",
-    "category": "DOMESTIC",
-    "matchCount": 8
-  },
-  "12731": {
-    "id": 12731,
-    "name": "Big Bash League 2026-27",
-    "category": "T20_LEAGUE",
-    "matchCount": 10
+    "matchCount": 21
   },
   "11913": {
     "id": 11913,
@@ -39,13 +21,19 @@
     "id": 11858,
     "name": "New Zealand tour of Australia, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 7
+    "matchCount": 8
+  },
+  "12731": {
+    "id": 12731,
+    "name": "Big Bash League 2026-27",
+    "category": "T20_LEAGUE",
+    "matchCount": 10
   },
   "11612": {
     "id": 11612,
     "name": "England tour of South Africa, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 8
+    "matchCount": 9
   },
   "11784": {
     "id": 11784,
@@ -57,13 +45,25 @@
     "id": 13347,
     "name": "Super Smash 2026-27",
     "category": "T20_LEAGUE",
-    "matchCount": 6
+    "matchCount": 9
+  },
+  "12442": {
+    "id": 12442,
+    "name": "Vijay Hazare Trophy Elite 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 32
+  },
+  "12444": {
+    "id": 12444,
+    "name": "Vijay Hazare Trophy Plate 2026",
+    "category": "DOMESTIC",
+    "matchCount": 2
   },
   "13140": {
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 6
+    "matchCount": 12
   },
   "11924": {
     "id": 11924,
