@@ -1,57 +1,45 @@
 {
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 21
-  },
-  "11913": {
-    "id": 11913,
-    "name": "Sri Lanka tour of India, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 4
-  },
-  "13780": {
-    "id": 13780,
-    "name": "Uzbekistan tour of Thailand, 2026",
-    "category": "INTERNATIONAL",
-    "matchCount": 4
-  },
   "11858": {
     "id": 11858,
     "name": "New Zealand tour of Australia, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 8
+    "matchCount": 13
   },
   "12731": {
     "id": 12731,
     "name": "Big Bash League 2026-27",
     "category": "T20_LEAGUE",
-    "matchCount": 10
+    "matchCount": 12
   },
   "11612": {
     "id": 11612,
     "name": "England tour of South Africa, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 9
+    "matchCount": 14
+  },
+  "13593": {
+    "id": 13593,
+    "name": "Indian Softball Cricket League 2026",
+    "category": "DOMESTIC",
+    "matchCount": 14
   },
   "11784": {
     "id": 11784,
     "name": "India Women tour of South Africa, 2026",
     "category": "WOMEN",
-    "matchCount": 4
+    "matchCount": 6
   },
   "13347": {
     "id": 13347,
     "name": "Super Smash 2026-27",
     "category": "T20_LEAGUE",
-    "matchCount": 9
+    "matchCount": 12
   },
   "12442": {
     "id": 12442,
     "name": "Vijay Hazare Trophy Elite 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 32
+    "matchCount": 64
   },
   "12444": {
     "id": 12444,
@@ -63,19 +51,25 @@
     "id": 13140,
     "name": "CSA Four-Day Series Division One 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 12
+    "matchCount": 24
   },
-  "11924": {
-    "id": 11924,
-    "name": "Zimbabwe tour of India, 2027",
+  "11913": {
+    "id": 11913,
+    "name": "Sri Lanka tour of India, 2026",
     "category": "INTERNATIONAL",
-    "matchCount": 1
+    "matchCount": 2
   },
   "13773": {
     "id": 13773,
     "name": "Philippines Women tour of Indonesia, 2026",
     "category": "WOMEN",
-    "matchCount": 5
+    "matchCount": 9
+  },
+  "11924": {
+    "id": 11924,
+    "name": "Zimbabwe tour of India, 2027",
+    "category": "INTERNATIONAL",
+    "matchCount": 2
   },
   "13618": {
     "id": 13618,

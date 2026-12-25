@@ -1,22 +1,4 @@
 {
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "barabati-stadium_cuttack": {
-    "name": "Barabati Stadium",
-    "city": "Cuttack",
-    "country": "India",
-    "timezone": "+05:30"
-  },
-  "terdthai-cricket-ground_bangkok": {
-    "name": "Terdthai Cricket Ground",
-    "city": "Bangkok",
-    "country": "Thailand",
-    "timezone": "+07:00"
-  },
   "melbourne-cricket-ground_melbourne": {
     "name": "Melbourne Cricket Ground",
     "city": "Melbourne",
@@ -40,6 +22,12 @@
     "city": "Centurion",
     "country": "South Africa",
     "timezone": "+02:00"
+  },
+  "acharya-stadium_bengaluru": {
+    "name": "Acharya Stadium",
+    "city": "Bengaluru",
+    "country": "India",
+    "timezone": "+05:30"
   },
   "willowmoore-park_benoni": {
     "name": "Willowmoore Park",
@@ -203,17 +191,11 @@
     "country": "Australia",
     "timezone": "+10:00"
   },
-  "newlands_cape-town": {
-    "name": "Newlands",
-    "city": "Cape Town",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "eden-gardens_kolkata": {
-    "name": "Eden Gardens",
-    "city": "Kolkata",
-    "country": "India",
-    "timezone": "+05:30"
+  "udayana-cricket-ground_bali": {
+    "name": "Udayana Cricket Ground",
+    "city": "Bali",
+    "country": "Indonesia",
+    "timezone": "+07:00"
   },
   "bellerive-oval_hobart": {
     "name": "Bellerive Oval",
@@ -233,11 +215,23 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
-  "udayana-cricket-ground_bali": {
-    "name": "Udayana Cricket Ground",
-    "city": "Bali",
-    "country": "Indonesia",
-    "timezone": "+07:00"
+  "newlands_cape-town": {
+    "name": "Newlands",
+    "city": "Cape Town",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "eden-gardens_kolkata": {
+    "name": "Eden Gardens",
+    "city": "Kolkata",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "rajiv-gandhi-international-stadium_hyderabad": {
+    "name": "Rajiv Gandhi International Stadium",
+    "city": "Hyderabad",
+    "country": "India",
+    "timezone": "+05:30"
   },
   "francis-plain-oval-saint-helena_francis": {
     "name": "Francis Plain Oval, Saint Helena",
