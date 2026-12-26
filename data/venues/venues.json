@@ -5,29 +5,11 @@
     "country": "Australia",
     "timezone": "+11:00"
   },
-  "sydney-cricket-ground_sydney": {
-    "name": "Sydney Cricket Ground",
-    "city": "Sydney",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "perth-stadium_perth": {
-    "name": "Perth Stadium",
-    "city": "Perth",
-    "country": "Australia",
-    "timezone": "+08:00"
-  },
   "supersport-park_centurion": {
     "name": "SuperSport Park",
     "city": "Centurion",
     "country": "South Africa",
     "timezone": "+02:00"
-  },
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
   },
   "willowmoore-park_benoni": {
     "name": "Willowmoore Park",
@@ -185,6 +167,12 @@
     "country": "India",
     "timezone": "+05:30"
   },
+  "acharya-stadium_bengaluru": {
+    "name": "Acharya Stadium",
+    "city": "Bengaluru",
+    "country": "India",
+    "timezone": "+05:30"
+  },
   "the-gabba_brisbane": {
     "name": "The Gabba",
     "city": "Brisbane",
@@ -215,6 +203,12 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
+  "perth-stadium_perth": {
+    "name": "Perth Stadium",
+    "city": "Perth",
+    "country": "Australia",
+    "timezone": "+08:00"
+  },
   "newlands_cape-town": {
     "name": "Newlands",
     "city": "Cape Town",
@@ -227,9 +221,33 @@
     "country": "India",
     "timezone": "+05:30"
   },
+  "sydney-cricket-ground_sydney": {
+    "name": "Sydney Cricket Ground",
+    "city": "Sydney",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
   "rajiv-gandhi-international-stadium_hyderabad": {
     "name": "Rajiv Gandhi International Stadium",
     "city": "Hyderabad",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "adelaide-oval_adelaide": {
+    "name": "Adelaide Oval",
+    "city": "Adelaide",
+    "country": "Australia",
+    "timezone": "+10:30"
+  },
+  "aca-vdca-cricket-stadium_visakhapatnam": {
+    "name": "ACA-VDCA Cricket Stadium",
+    "city": "Visakhapatnam",
+    "country": "India",
+    "timezone": "+05:30"
+  },
+  "dr-pvg-raju-aca-sports-complex_vizianagaram-andhra-pradesh": {
+    "name": "Dr PVG Raju ACA Sports Complex",
+    "city": "Vizianagaram, Andhra Pradesh",
     "country": "India",
     "timezone": "+05:30"
   },
