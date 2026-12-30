@@ -1,68 +1,62 @@
 {
-  "11858": {
-    "id": 11858,
-    "name": "New Zealand tour of Australia, 2026-27",
-    "category": "INTERNATIONAL",
-    "matchCount": 7
-  },
-  "13140": {
-    "id": 13140,
-    "name": "CSA Four-Day Series Division One 2026-27",
-    "category": "DOMESTIC",
-    "matchCount": 9
-  },
   "11784": {
     "id": 11784,
     "name": "India Women tour of South Africa, 2026",
     "category": "WOMEN",
-    "matchCount": 4
+    "matchCount": 2
   },
   "13773": {
     "id": 13773,
     "name": "Philippines Women tour of Indonesia, 2026",
     "category": "WOMEN",
-    "matchCount": 6
-  },
-  "13347": {
-    "id": 13347,
-    "name": "Super Smash 2026-27",
-    "category": "T20_LEAGUE",
-    "matchCount": 12
+    "matchCount": 2
   },
   "12731": {
     "id": 12731,
     "name": "Big Bash League 2026-27",
     "category": "T20_LEAGUE",
-    "matchCount": 11
+    "matchCount": 12
   },
-  "13593": {
-    "id": 13593,
-    "name": "Indian Softball Cricket League 2026",
-    "category": "DOMESTIC",
-    "matchCount": 2
+  "13347": {
+    "id": 13347,
+    "name": "Super Smash 2026-27",
+    "category": "T20_LEAGUE",
+    "matchCount": 9
   },
   "12442": {
     "id": 12442,
     "name": "Vijay Hazare Trophy Elite 2026-27",
     "category": "DOMESTIC",
-    "matchCount": 8
+    "matchCount": 10
   },
   "11612": {
     "id": 11612,
     "name": "England tour of South Africa, 2026-27",
     "category": "INTERNATIONAL",
-    "matchCount": 6
+    "matchCount": 7
   },
   "11924": {
     "id": 11924,
     "name": "Zimbabwe tour of India, 2027",
     "category": "INTERNATIONAL",
-    "matchCount": 3
+    "matchCount": 4
+  },
+  "11858": {
+    "id": 11858,
+    "name": "New Zealand tour of Australia, 2026-27",
+    "category": "INTERNATIONAL",
+    "matchCount": 5
+  },
+  "13150": {
+    "id": 13150,
+    "name": "CSA Three-Day Series Division Two 2026-27",
+    "category": "DOMESTIC",
+    "matchCount": 2
   },
   "13618": {
     "id": 13618,
     "name": "Falkland Islands Women tour of Saint Helena, 2026",
     "category": "WOMEN",
-    "matchCount": 2
+    "matchCount": 3
   }
 }

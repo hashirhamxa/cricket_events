@@ -1,28 +1,4 @@
 {
-  "melbourne-cricket-ground_melbourne": {
-    "name": "Melbourne Cricket Ground",
-    "city": "Melbourne",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "north-west-university-no1-ground_potchefstroom": {
-    "name": "North-West University No1 Ground",
-    "city": "Potchefstroom",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "mangaung-oval_bloemfontein": {
-    "name": "Mangaung Oval",
-    "city": "Bloemfontein",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
-  "boland-park_paarl": {
-    "name": "Boland Park",
-    "city": "Paarl",
-    "country": "South Africa",
-    "timezone": "+02:00"
-  },
   "senwes-park_potchefstroom": {
     "name": "Senwes Park",
     "city": "Potchefstroom",
@@ -35,41 +11,17 @@
     "country": "Indonesia",
     "timezone": "+07:00"
   },
-  "hagley-oval_christchurch": {
-    "name": "Hagley Oval",
-    "city": "Christchurch",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "molyneux-park_alexandra": {
-    "name": "Molyneux Park",
-    "city": "Alexandra",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "seddon-park_hamilton": {
-    "name": "Seddon Park",
-    "city": "Hamilton",
-    "country": "New Zealand",
-    "timezone": "+13:00"
-  },
-  "perth-stadium_perth": {
-    "name": "Perth Stadium",
-    "city": "Perth",
-    "country": "Australia",
-    "timezone": "+08:00"
-  },
-  "acharya-stadium_bengaluru": {
-    "name": "Acharya Stadium",
-    "city": "Bengaluru",
-    "country": "India",
-    "timezone": "+05:30"
-  },
   "adelaide-oval_adelaide": {
     "name": "Adelaide Oval",
     "city": "Adelaide",
     "country": "Australia",
     "timezone": "+10:30"
+  },
+  "melbourne-cricket-ground_melbourne": {
+    "name": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "timezone": "+11:00"
   },
   "the-gabba_brisbane": {
     "name": "The Gabba",
@@ -80,6 +32,12 @@
   "pukekura-park_new-plymouth": {
     "name": "Pukekura Park",
     "city": "New Plymouth",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "seddon-park_hamilton": {
+    "name": "Seddon Park",
+    "city": "Hamilton",
     "country": "New Zealand",
     "timezone": "+13:00"
   },
@@ -104,6 +62,12 @@
   "sydney-showground-stadium_sydney": {
     "name": "Sydney Showground Stadium",
     "city": "Sydney",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
+  "manuka-oval_canberra": {
+    "name": "Manuka Oval",
+    "city": "Canberra",
     "country": "Australia",
     "timezone": "+11:00"
   },
@@ -137,11 +101,41 @@
     "country": "India",
     "timezone": "+05:30"
   },
-  "manuka-oval_canberra": {
-    "name": "Manuka Oval",
-    "city": "Canberra",
+  "boland-park_paarl": {
+    "name": "Boland Park",
+    "city": "Paarl",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "eden-park-outer-oval_auckland": {
+    "name": "Eden Park Outer Oval",
+    "city": "Auckland",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "hagley-oval_christchurch": {
+    "name": "Hagley Oval",
+    "city": "Christchurch",
+    "country": "New Zealand",
+    "timezone": "+13:00"
+  },
+  "perth-stadium_perth": {
+    "name": "Perth Stadium",
+    "city": "Perth",
     "country": "Australia",
-    "timezone": "+11:00"
+    "timezone": "+08:00"
+  },
+  "city-oval_pietermaritzburg": {
+    "name": "City Oval",
+    "city": "Pietermaritzburg",
+    "country": "South Africa",
+    "timezone": "+02:00"
+  },
+  "polokwane-cricket-club_polokwane": {
+    "name": "Polokwane Cricket Club",
+    "city": "Polokwane",
+    "country": "South Africa",
+    "timezone": "+02:00"
   },
   "francis-plain-oval-saint-helena_francis": {
     "name": "Francis Plain Oval, Saint Helena",
