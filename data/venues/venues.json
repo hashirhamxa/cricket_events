@@ -1,16 +1,4 @@
 {
-  "melbourne-cricket-ground_melbourne": {
-    "name": "Melbourne Cricket Ground",
-    "city": "Melbourne",
-    "country": "Australia",
-    "timezone": "+11:00"
-  },
-  "the-gabba_brisbane": {
-    "name": "The Gabba",
-    "city": "Brisbane",
-    "country": "Australia",
-    "timezone": "+10:00"
-  },
   "pukekura-park_new-plymouth": {
     "name": "Pukekura Park",
     "city": "New Plymouth",
@@ -83,6 +71,12 @@
     "country": "New Zealand",
     "timezone": "+13:00"
   },
+  "melbourne-cricket-ground_melbourne": {
+    "name": "Melbourne Cricket Ground",
+    "city": "Melbourne",
+    "country": "Australia",
+    "timezone": "+11:00"
+  },
   "perth-stadium_perth": {
     "name": "Perth Stadium",
     "city": "Perth",
@@ -95,11 +89,23 @@
     "country": "Australia",
     "timezone": "+11:00"
   },
+  "adelaide-oval_adelaide": {
+    "name": "Adelaide Oval",
+    "city": "Adelaide",
+    "country": "Australia",
+    "timezone": "+10:30"
+  },
   "rajiv-gandhi-international-stadium_hyderabad": {
     "name": "Rajiv Gandhi International Stadium",
     "city": "Hyderabad",
     "country": "India",
     "timezone": "+05:30"
+  },
+  "francis-plain-oval-saint-helena_francis": {
+    "name": "Francis Plain Oval, Saint Helena",
+    "city": "Francis",
+    "country": "Saint Helena",
+    "timezone": "+00:00"
   },
   "wankhede-stadium_mumbai": {
     "name": "Wankhede Stadium",
@@ -124,11 +130,5 @@
     "city": "Polokwane",
     "country": "South Africa",
     "timezone": "+02:00"
-  },
-  "francis-plain-oval-saint-helena_francis": {
-    "name": "Francis Plain Oval, Saint Helena",
-    "city": "Francis",
-    "country": "Saint Helena",
-    "timezone": "+00:00"
   }
 }
